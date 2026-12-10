@@ -57,7 +57,7 @@ single-handedly, from first commit to production.
 | [Boatrust Madeira](https://boatrustmadeira.com/pt) | Yacht registration and management, explained without jargon in three languages | Laravel · Tailwind · Alpine.js |
 | [Menezauto](https://menezauto.com/pt) | Car dealership with its own catalogue and a back-office the team runs unaided | Laravel · MySQL · Tailwind |
 | [Rent A Boat Madeira](https://rentaboatmadeira.com/pt) | Crewed charter bookings, structured instead of handled over WhatsApp | Laravel · MySQL · Booking |
-| [Velvet Lounge Bar](https://velvet-lounge-bar.nolva.pt/pt) | Lounge bar: atmosphere, events calendar and menu, built for the phone | Next.js · TypeScript · Tailwind |
+| [Ohmo](https://ohmo.nolva.pt) (demo) | Electronics and PC-parts store: filters, PC builder with live compatibility checks, 4-step checkout | Next.js · React 19 · Tailwind |
 
 More, with the problem each one solved, at **[nolva.pt](https://www.nolva.pt)**.
 

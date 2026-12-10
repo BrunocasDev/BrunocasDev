@@ -57,7 +57,7 @@ commit até produção.
 | [Boatrust Madeira](https://boatrustmadeira.com/pt) | Registo e gestão de iates, explicado sem jargão em três idiomas | Laravel · Tailwind · Alpine.js |
 | [Menezauto](https://menezauto.com/pt) | Stand automóvel com catálogo próprio e um backoffice que a equipa usa sem ajuda | Laravel · MySQL · Tailwind |
 | [Rent A Boat Madeira](https://rentaboatmadeira.com/pt) | Reservas de barcos com tripulação, estruturadas em vez de tratadas por WhatsApp | Laravel · MySQL · Booking |
-| [Velvet Lounge Bar](https://velvet-lounge-bar.nolva.pt/pt) | Lounge bar: ambiente, agenda de eventos e menu, pensado para o telemóvel | Next.js · TypeScript · Tailwind |
+| [Ohmo](https://ohmo.nolva.pt) (demo) | Loja de eletrónica e componentes de PC: filtros, configurador de PC com compatibilidade em tempo real, checkout em 4 passos | Next.js · React 19 · Tailwind |
 
 Mais, com o problema que cada um resolveu, em **[nolva.pt](https://www.nolva.pt)**.
 
